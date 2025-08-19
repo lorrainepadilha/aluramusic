@@ -1,0 +1,60 @@
+body {
+    color:rgb(14, 10, 10);
+    background:rgb(14, 34, 59);
+    margin: 0px;
+    font-family: "Chakra Petch", sans-serif;
+    margin-bottom: 100px; ;
+}
+
+header {
+    border-bottom: solid 5px rgb(14, 34, 59);
+    padding: 20px;
+    font-size: 32px;
+    color : rgb(255, 252, 252);
+}
+
+ .chamada{
+    background: rgb(208, 204, 212);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+} 
+    
+h1 {
+    font-size: 30px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.categoria-musicas{
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.categoria-musicas img {
+    opacity: 0.5 ;
+    height: 200px;
+}
+
+.categoria-musicas img:hover {
+    opacity: 1.0;
+    border: solid 1px rgb(78, 0, 102);
+ } 
+
+ .categoria h2 {
+ color: rgb(255, 253, 253); 
+}
